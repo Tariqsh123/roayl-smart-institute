@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Smart Institute of Health Sciences &amp; Professional Studies</title>
+    <meta name="description" content="Royal Smart Institute - Transforming Healthcare Education Through Excellence, Innovation & Leadership." />
+    <link rel="icon" href="images/logo.png" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#001a3f',
+                        secondary: '#a96812',
+                        gold: '#a96812',
+                        goldLight: '#d4a05a',
+                        goldSoft: '#e8c99b',
+                        brownLight: '#f5e8d8',
+                        bgWarm: '#fdf8f3',
+                        bgLight: '#F8FAFC',
+                        textDark: '#0F172A',
+                        textSecondary: '#64748B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer>
+    </script>
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer>
+    </script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="top-bar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex items-center gap-4 flex-wrap">
+                <span class="flex items-center gap-1 text-goldLight"><i class="fas fa-graduation-cap"></i> Admissions Open 2026</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="#" class="flex items-center gap-1"><i class="fas fa-envelope"></i> <span class="hide-mobile">info@royalsmart.edu</span></a>
+                <a href="#" class="flex items-center gap-1"><i class="fas fa-phone"></i> <span class="hide-mobile">+1 (234) 567-890</span></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 main-header-inner">
+            <div class="flex items-center justify-between h-[70px]">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 flex-shrink-0">
+                    <img src="images/logo.png" alt="Royal Smart Institute" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div style="display:none;" class="flex items-center gap-2">
+                        <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white font-bold text-lg shadow-sm">
+                            <i class="fas fa-heartbeat text-goldLight"></i>
+                        </div>
+                        <div class="leading-tight">
+                            <div class="font-bold text-primary text-sm tracking-tight">ROYAL SMART</div>
+                            <div class="text-[10px] font-medium text-textSecondary tracking-wider">INSTITUTE OF HEALTH SCIENCES</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nav Links -->
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="nav-link active"> Home</a>
+                    <a href="#about" class="nav-link"> About Us</a>
+                    <a href="#programs" class="nav-link"> Programs</a>
+                    <a href="#admissions" class="nav-link">Admissions</a>
+                    <a href="#research" class="nav-link"> Research</a>
+                    <a href="#student-life" class="nav-link"> Student Life</a>
+                    <a href="#faculty" class="nav-link"> Faculty</a>
+                    <a href="#news" class="nav-link"> News</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <div class="header-cta-mobile mt-2">
+                        <a href="#" class="btn-primary text-sm py-2 px-6">Apply Now</a>
+                    </div>
+                </div>
+
+                <!-- Desktop CTA -->
+                <div class="header-cta-desktop flex items-center gap-3">
+                    <a href="#" class="btn-primary text-sm py-2 px-6"> Apply Now</a>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================== -->
+    <!-- HERO SECTION -->
+    <!-- ============================================================== -->
+    <section id="home" class="hero">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7" data-aos="fade-up">
+                    <span class="inline-block bg-goldLight/20 text-goldLight text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded-full border border-goldLight/20 mb-4">
+                        <i class="fas fa-award mr-1"></i> World-Class Education
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight">
+                        Transforming Healthcare <br /><span>Through Excellence, Innovation &amp; Leadership</span>
+                    </h1>
+                    <p class="mt-4 text-base md:text-lg">
+                        Royal Smart Institute of Health Sciences &amp; Professional Studies is committed to developing highly competent healthcare professionals, innovative leaders, researchers, and change-makers.
+                    </p>
+                    <div class="flex flex-wrap gap-3 mt-6">
+                        <a href="#programs" class="btn-gold-light"><i class="fas fa-graduation-cap"></i> Explore Programs</a>
+                        <a href="#admissions" class="btn-outline-white"><i class="fas fa-paper-plane"></i> Apply Now</a>
+                    </div>
+                    <!-- Stats -->
+                    <!-- <div class=" grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8">
+                        <div class="hero-stat"><div class="number"><i class="fas fa-user-graduate mr-1 text-goldLight/40"></i>5000+</div><div class="label">Students</div></div>
+                        <div class="hero-stat"><div class="number"><i class="fas fa-chalkboard-teacher mr-1 text-goldLight/40"></i>100+</div><div class="label">Expert Faculty</div></div>
+                        <div class="hero-stat"><div class="number"><i class="fas fa-book mr-1 text-goldLight/40"></i>20+</div><div class="label">Programs</div></div>
+                        <div class="hero-stat"><div class="number"><i class="fas fa-chart-line mr-1 text-goldLight/40"></i>95%</div><div class="label">Success Rate</div></div>
+                    </div> -->
+                </div>
+                <!-- <div class="lg:col-span-5 hidden lg:block" data-aos="fade-left">
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-white/5 rounded-xl p-4 text-center hover:bg-white/10 transition">
+                                <i class="fas fa-stethoscope text-3xl text-goldLight mb-1"></i>
+                                <p class="text-white/80 text-sm font-medium">Clinical Excellence</p>
+                            </div>
+                            <div class="bg-white/5 rounded-xl p-4 text-center hover:bg-white/10 transition">
+                                <i class="fas fa-robot text-3xl text-goldLight mb-1"></i>
+                                <p class="text-white/80 text-sm font-medium">AI &amp; Digital Health</p>
+                            </div>
+                            <div class="bg-white/5 rounded-xl p-4 text-center hover:bg-white/10 transition">
+                                <i class="fas fa-flask text-3xl text-goldLight mb-1"></i>
+                                <p class="text-white/80 text-sm font-medium">Research &amp; Innovation</p>
+                            </div>
+                            <div class="bg-white/5 rounded-xl p-4 text-center hover:bg-white/10 transition">
+                                <i class="fas fa-rocket text-3xl text-goldLight mb-1"></i>
+                                <p class="text-white/80 text-sm font-medium">Entrepreneurship</p>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- WHY CHOOSE US -->
+    <!-- ============================================================== -->
+    <section class="py-16 md:py-20 bg-bgLight" id="why">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-star mr-1"></i> Why Choose Us</span>
+                <h2 class="section-title">Why Choose <span>Royal Smart Institute</span></h2>
+                <p class="section-sub mx-auto mt-2">A future-focused institution where healthcare education meets innovation, research, and leadership.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-award"></i></div>
+                    <h4 class="font-bold text-primary text-lg mt-3">Excellence in Healthcare Education</h4>
+                    <p class="text-textSecondary text-sm mt-1">Internationally aligned curricula designed to meet modern healthcare and industry standards.</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-microchip"></i></div>
+                    <h4 class="font-bold text-primary text-lg mt-3">AI &amp; Digital Health Integration</h4>
+                    <p class="text-textSecondary text-sm mt-1">Preparing graduates through AI, Digital Health, Telemedicine, and Smart Healthcare Systems.</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-microscope"></i></div>
+                    <h4 class="font-bold text-primary text-lg mt-3">Research &amp; Innovation Focus</h4>
+                    <p class="text-textSecondary text-sm mt-1">Encouraging students to become researchers, innovators, and evidence-based practitioners.</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h4 class="font-bold text-primary text-lg mt-3">Clinical Excellence</h4>
+                    <p class="text-textSecondary text-sm mt-1">Hands-on learning through hospitals, healthcare facilities, and community health projects.</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-users-cog"></i></div>
+                    <h4 class="font-bold text-primary text-lg mt-3">Leadership Development</h4>
+                    <p class="text-textSecondary text-sm mt-1">Building future healthcare leaders with communication, management, and decision-making skills.</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-lightbulb"></i></div>
+                    <h4 class="font-bold text-primary text-lg mt-3">Entrepreneurship &amp; Innovation</h4>
+                    <p class="text-textSecondary text-sm mt-1">Empowering students to launch healthcare startups and innovative solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- ABOUT + IMAGE -->
+    <!-- ============================================================== -->
+    <section id="about" class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <div class="rounded-2xl overflow-hidden shadow-xl">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-primary/30 to-goldLight/20 flex items-center justify-center text-7xl text-white/30"
+                        style="background-image: url('https://media.istockphoto.com/id/1482826967/photo/medical-student-thinking-or-writing-books-in-research-education-wellness-studying-or-hospital.jpg?s=612x612&w=0&k=20&c=ig1eeqKClk9-eTQgEAKZnh1XRrWPHblGeywaEA9R01E='); background-size: cover; background-position: center;">
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <span class="section-badge"><i class="fas fa-info-circle mr-1"></i> About Us</span>
+                    <h2 class="section-title">Welcome to the <span>Future of Healthcare</span> Education</h2>
+                    <p class="text-textSecondary text-base md:text-lg leading-relaxed mt-3">
+                        Royal Smart Institute integrates <strong class="text-primary">Healthcare Education</strong>, <strong class="text-primary">Artificial Intelligence</strong>, <strong class="text-primary">Digital Transformation</strong>, <strong class="text-primary">Clinical Excellence</strong>, <strong class="text-primary">Research</strong>, <strong class="text-primary">Innovation</strong>, and <strong class="text-primary">Entrepreneurship</strong> to prepare students for the rapidly evolving healthcare landscape.
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 mt-6">
+                        <div class="bg-bgLight rounded-xl p-4 border border-gray-100">
+                            <h5 class="font-bold text-primary text-sm"><i class="fas fa-bullseye text-gold mr-2"></i>Our Mission</h5>
+                            <p class="text-textSecondary text-xs mt-1">To transform students into competent healthcare professionals and visionary leaders.</p>
+                        </div>
+                        <div class="bg-bgLight rounded-xl p-4 border border-gray-100">
+                            <h5 class="font-bold text-primary text-sm"><i class="fas fa-eye text-gold mr-2"></i>Our Vision</h5>
+                            <p class="text-textSecondary text-xs mt-1">To become a globally recognized center of excellence in health sciences and innovation.</p>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="font-semibold text-primary text-sm uppercase tracking-wider"><i class="fas fa-heart text-gold mr-2"></i>Core Values</p>
+                        <div class="flex flex-wrap gap-2 mt-1">
+                            <span class="bg-primary/5 text-primary text-xs font-medium px-3 py-1 rounded-full"><i class="fas fa-check-circle text-gold mr-1"></i>Excellence</span>
+                            <span class="bg-primary/5 text-primary text-xs font-medium px-3 py-1 rounded-full"><i class="fas fa-check-circle text-gold mr-1"></i>Integrity</span>
+                            <span class="bg-primary/5 text-primary text-xs font-medium px-3 py-1 rounded-full"><i class="fas fa-check-circle text-gold mr-1"></i>Leadership</span>
+                            <span class="bg-primary/5 text-primary text-xs font-medium px-3 py-1 rounded-full"><i class="fas fa-check-circle text-gold mr-1"></i>Innovation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PROGRAMS -->
+    <!-- ============================================================== -->
+    <section id="programs" class="py-16 md:py-20 bg-brown-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-book-open mr-1"></i> Academic Programs</span>
+                <h2 class="section-title">World-Class <span>Healthcare</span> Programs</h2>
+                <p class="section-sub mx-auto mt-2">Designed to meet the demands of modern healthcare and prepare you for a future of excellence.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+                <!-- BSN -->
+                <div class="program-card" data-aos="fade-up">
+                    <div class="icon"><i class="fas fa-user-md"></i></div>
+                    <h4>Bachelor of Science in Nursing (BSN)</h4>
+                    <div class="tagline"><i class="fas fa-heartbeat mr-1"></i> Caring Beyond Treatment. Leading Beyond Boundaries.</div>
+                    <p>Clinical Nursing Practice · Community Health · Adult Health · Pediatric · Mental Health · Critical Care · Nursing Leadership · Research · Evidence-Based Practice · Digital Healthcare</p>
+                    <div class="career-tags">
+                        <span><i class="fas fa-user-md mr-1"></i>Registered Nurse</span>
+                        <span><i class="fas fa-stethoscope mr-1"></i>Clinical Nurse Specialist</span>
+                        <span><i class="fas fa-hospital mr-1"></i>Critical Care Nurse</span>
+                        <span><i class="fas fa-users mr-1"></i>Community Health Nurse</span>
+                        <span><i class="fas fa-chalkboard-teacher mr-1"></i>Nursing Educator</span>
+                        <span><i class="fas fa-building mr-1"></i>Healthcare Administrator</span>
+                    </div>
+                </div>
+                <!-- Health Sciences -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon"><i class="fas fa-dna"></i></div>
+                    <h4>Bachelor of Science in Health Sciences</h4>
+                    <div class="tagline"><i class="fas fa-flask mr-1"></i> Advancing Human Health Through Science, Research &amp; Innovation</div>
+                    <p>Human Biology · Public Health · Epidemiology · Healthcare Analytics · Health Informatics · Medical Research · AI in Healthcare</p>
+                    <div class="career-tags">
+                        <span><i class="fas fa-flask mr-1"></i>Health Scientist</span>
+                        <span><i class="fas fa-users mr-1"></i>Public Health Professional</span>
+                        <span><i class="fas fa-clipboard-list mr-1"></i>Clinical Research Coordinator</span>
+                        <span><i class="fas fa-chart-line mr-1"></i>Health Policy Analyst</span>
+                        <span><i class="fas fa-handshake mr-1"></i>Healthcare Consultant</span>
+                    </div>
+                </div>
+                <!-- Allied Health -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon"><i class="fas fa-briefcase-medical"></i></div>
+                    <h4>Bachelor of Science in Allied Health Sciences</h4>
+                    <div class="tagline"><i class="fas fa-hand-holding-heart mr-1"></i> Supporting Healthcare. Strengthening Lives.</div>
+                    <p>Medical Diagnostics · Clinical Laboratory Sciences · Rehabilitation Sciences · Healthcare Technology · Patient Care Management</p>
+                    <div class="career-tags">
+                        <span><i class="fas fa-briefcase-medical mr-1"></i>Allied Health Professional</span>
+                        <span><i class="fas fa-microscope mr-1"></i>Diagnostic Technologist</span>
+                        <span><i class="fas fa-flask mr-1"></i>Clinical Laboratory Specialist</span>
+                        <span><i class="fas fa-check-circle mr-1"></i>Healthcare Quality Officer</span>
+                    </div>
+                </div>
+                <!-- Entrepreneurship -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon"><i class="fas fa-rocket"></i></div>
+                    <h4>Bachelor of Science in Entrepreneurship &amp; Innovation</h4>
+                    <div class="tagline"><i class="fas fa-lightbulb mr-1"></i> Creating Healthcare Innovators &amp; Future Business Leaders</div>
+                    <p>Entrepreneurship · Startup Development · Business Management · Innovation Management · AI Business Applications · Strategic Leadership</p>
+                    <div class="career-tags">
+                        <span><i class="fas fa-rocket mr-1"></i>Healthcare Entrepreneur</span>
+                        <span><i class="fas fa-users mr-1"></i>Startup Founder</span>
+                        <span><i class="fas fa-lightbulb mr-1"></i>Innovation Manager</span>
+                        <span><i class="fas fa-chart-line mr-1"></i>Business Development Executive</span>
+                    </div>
+                </div>
+                <!-- Midwifery -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="icon"><i class="fas fa-baby"></i></div>
+                    <h4>Bachelor of Science in Midwifery</h4>
+                    <div class="tagline"><i class="fas fa-heart mr-1"></i> Empowering Mothers. Protecting Generations.</div>
+                    <p>Maternal Health · Antenatal Care · Labor &amp; Delivery Management · Neonatal Care · Women's Health Promotion</p>
+                    <div class="career-tags">
+                        <span><i class="fas fa-baby mr-1"></i>Professional Midwife</span>
+                        <span><i class="fas fa-heart mr-1"></i>Maternal Health Specialist</span>
+                        <span><i class="fas fa-female mr-1"></i>Women's Health Educator</span>
+                        <span><i class="fas fa-users mr-1"></i>Community Midwife</span>
+                    </div>
+                </div>
+                <!-- Health Management -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="icon"><i class="fas fa-hospital-alt"></i></div>
+                    <h4>Bachelor of Science in Health Management</h4>
+                    <div class="tagline"><i class="fas fa-building mr-1"></i> Leading Healthcare Organizations for a Better Future</div>
+                    <p>Hospital Management · Health Economics · Healthcare Policy · Strategic Planning · Human Resource Management · Digital Healthcare Systems</p>
+                    <div class="career-tags">
+                        <span><i class="fas fa-building mr-1"></i>Hospital Administrator</span>
+                        <span><i class="fas fa-users-cog mr-1"></i>Healthcare Manager</span>
+                        <span><i class="fas fa-chart-pie mr-1"></i>Health Services Director</span>
+                        <span><i class="fas fa-handshake mr-1"></i>Healthcare Consultant</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- STATISTICS COUNTER SECTION -->
+    <!-- ============================================================== -->
+    <section class="py-16 md:py-20 text-white hero-stat-number">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center" data-aos="fade-up">
+                <div>
+                    <div class="stat-number text-goldLight"><i class="fas fa-user-graduate mr-2 text-goldLight/40"></i>5000+</div>
+                    <div class="text-white/60 text-sm font-medium mt-1"><i class="fas fa-users mr-1"></i> Students Enrolled</div>
+                </div>
+                <div>
+                    <div class="stat-number text-goldLight"><i class="fas fa-chalkboard-teacher mr-2 text-goldLight/40"></i>100+</div>
+                    <div class="text-white/60 text-sm font-medium mt-1"><i class="fas fa-user-tie mr-1"></i> Expert Faculty</div>
+                </div>
+                <div>
+                    <div class="stat-number text-goldLight"><i class="fas fa-book mr-2 text-goldLight/40"></i>20+</div>
+                    <div class="text-white/60 text-sm font-medium mt-1"><i class="fas fa-graduation-cap mr-1"></i> Academic Programs</div>
+                </div>
+                <div>
+                    <div class="stat-number text-goldLight"><i class="fas fa-chart-line mr-2 text-goldLight/40"></i>95%</div>
+                    <div class="text-white/60 text-sm font-medium mt-1"><i class="fas fa-trophy mr-1"></i> Graduate Success Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- RESEARCH & INNOVATION -->
+    <!-- ============================================================== -->
+    <section id="research" class="py-16 md:py-20 bg-primary text-white" style="background: linear-gradient(135deg, #001a3f 0%, #002b5c 100%);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="inline-block bg-goldLight/20 text-goldLight text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded-full border border-goldLight/20 mb-3">
+                    <i class="fas fa-flask mr-1"></i> Research &amp; Innovation
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white">Research, Innovation &amp; <span class="text-goldLight">Future Skills</span> Center</h2>
+                <p class="text-white/60 text-base max-w-2xl mx-auto mt-2">Driving the future of healthcare through cutting-edge research, innovation, and leadership development.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10" data-aos="fade-up" data-aos-delay="100">
+                <div class="research-card"><div class="icon"><i class="fas fa-microscope"></i></div><h5>Healthcare Research Projects</h5><p>Groundbreaking studies shaping tomorrow's medicine</p></div>
+                <div class="research-card"><div class="icon"><i class="fas fa-robot"></i></div><h5>AI &amp; Digital Health Labs</h5><p>Smart healthcare systems &amp; telemedicine innovation</p></div>
+                <div class="research-card"><div class="icon"><i class="fas fa-lightbulb"></i></div><h5>Innovation &amp; Entrepreneurship Hub</h5><p>Launching healthcare startups &amp; solutions</p></div>
+                <div class="research-card"><div class="icon"><i class="fas fa-sim-card"></i></div><h5>Clinical Simulation Centers</h5><p>Immersive hands-on clinical training</p></div>
+                <div class="research-card"><div class="icon"><i class="fas fa-users"></i></div><h5>Leadership Development Programs</h5><p>Building the next generation of healthcare leaders</p></div>
+                <div class="research-card"><div class="icon"><i class="fas fa-globe"></i></div><h5>International Collaborations</h5><p>Global partnerships for excellence</p></div>
+                <div class="research-card"><div class="icon"><i class="fas fa-handshake"></i></div><h5>Industry Partnerships</h5><p>Bridging academia and healthcare industry</p></div>
+                <div class="research-card"><div class="icon"><i class="fas fa-briefcase"></i></div><h5>Career Development Services</h5><p>Preparing students for successful careers</p></div>
+            </div>
+            <!-- <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-12 border-t border-white/10 pt-10 text-center" data-aos="fade-up">
+                <div><div class="text-3xl font-bold text-goldLight"><i class="fas fa-flask mr-2 text-goldLight/40"></i>150+</div><div class="text-white/50 text-sm">Research Projects</div></div>
+                <div><div class="text-3xl font-bold text-goldLight"><i class="fas fa-handshake mr-2 text-goldLight/40"></i>45+</div><div class="text-white/50 text-sm">Industry Partners</div></div>
+                <div><div class="text-3xl font-bold text-goldLight"><i class="fas fa-globe mr-2 text-goldLight/40"></i>30+</div><div class="text-white/50 text-sm">International Collaborations</div></div>
+                <div><div class="text-3xl font-bold text-goldLight"><i class="fas fa-file-alt mr-2 text-goldLight/40"></i>100+</div><div class="text-white/50 text-sm">Publications</div></div>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- STUDENT SUCCESS (Testimonials) -->
+    <!-- ============================================================== -->
+    <section id="student-life" class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-quote-right mr-1"></i> Student Success</span>
+                <h2 class="section-title">Stories of <span>Excellence</span></h2>
+                <p class="section-sub mx-auto mt-2">Real stories from our graduates who are making a difference in healthcare worldwide.</p>
+            </div>
+            <div class="mt-10" data-aos="fade-up">
+                <div class="swiper testimonialSwiper overflow-hidden pb-12">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-start gap-4">
+                                    <div class="avatar" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2250%22 height=%2250%22%3E%3Crect width=%2250%22 height=%2250%22 fill=%22%23001a3f%22/%3E%3Ctext x=%2225%22 y=%2232%22 text-anchor=%22middle%22 font-size=%2220%22 fill=%22%23fff%22 font-family=%22Inter%22%3EJD%3C/text%3E%3C/svg%3E');">JD</div>
+                                    <div>
+                                        <blockquote><i class="fas fa-quote-left text-gold/20 mr-1"></i>Royal Smart Institute gave me the clinical skills and leadership mindset I needed to become a Critical Care Nurse. The AI-integrated curriculum set me apart.</blockquote>
+                                        <p class="font-bold text-primary mt-2"><i class="fas fa-user-md text-gold mr-1"></i> Dr. Jessica Davis</p>
+                                        <p class="text-textSecondary text-sm"><i class="fas fa-hospital mr-1"></i> Critical Care Nurse, Mayo Clinic</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-start gap-4">
+                                    <div class="avatar" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2250%22 height=%2250%22%3E%3Crect width=%2250%22 height=%2250%22 fill=%22%23001a3f%22/%3E%3Ctext x=%2225%22 y=%2232%22 text-anchor=%22middle%22 font-size=%2220%22 fill=%22%23fff%22 font-family=%22Inter%22%3EMR%3C/text%3E%3C/svg%3E');">MR</div>
+                                    <div>
+                                        <blockquote><i class="fas fa-quote-left text-gold/20 mr-1"></i>The entrepreneurship program at RSI empowered me to launch my own health-tech startup. The mentorship and innovation hub were game-changers.</blockquote>
+                                        <p class="font-bold text-primary mt-2"><i class="fas fa-rocket text-gold mr-1"></i> Michael Rodriguez</p>
+                                        <p class="text-textSecondary text-sm"><i class="fas fa-building mr-1"></i> Founder, HealthAI Solutions</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-start gap-4">
+                                    <div class="avatar" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2250%22 height=%2250%22%3E%3Crect width=%2250%22 height=%2250%22 fill=%22%23001a3f%22/%3E%3Ctext x=%2225%22 y=%2232%22 text-anchor=%22middle%22 font-size=%2220%22 fill=%22%23fff%22 font-family=%22Inter%22%3ESW%3C/text%3E%3C/svg%3E');">SW</div>
+                                    <div>
+                                        <blockquote><i class="fas fa-quote-left text-gold/20 mr-1"></i>As a midwifery graduate, I felt fully prepared for maternal health challenges. The hands-on clinical training and compassionate faculty made all the difference.</blockquote>
+                                        <p class="font-bold text-primary mt-2"><i class="fas fa-baby text-gold mr-1"></i> Sarah Williams</p>
+                                        <p class="text-textSecondary text-sm"><i class="fas fa-globe mr-1"></i> Professional Midwife, Global Health Initiative</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-start gap-4">
+                                    <div class="avatar" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2250%22 height=%2250%22%3E%3Crect width=%2250%22 height=%2250%22 fill=%22%23001a3f%22/%3E%3Ctext x=%2225%22 y=%2232%22 text-anchor=%22middle%22 font-size=%2220%22 fill=%22%23fff%22 font-family=%22Inter%22%3EAK%3C/text%3E%3C/svg%3E');">AK</div>
+                                    <div>
+                                        <blockquote><i class="fas fa-quote-left text-gold/20 mr-1"></i>I transitioned from a clinical role to healthcare management thanks to the Health Management program. The strategic leadership skills I gained are invaluable.</blockquote>
+                                        <p class="font-bold text-primary mt-2"><i class="fas fa-user-md text-gold mr-1"></i> Dr. Amara Kaur</p>
+                                        <p class="text-textSecondary text-sm"><i class="fas fa-building mr-1"></i> Health Services Director, Unity Health</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination !bottom-0"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- FACULTY SECTION -->
+    <!-- ============================================================== -->
+    <section id="faculty" class="py-16 md:py-20 bg-brown-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-chalkboard-teacher mr-1"></i> Our Faculty</span>
+                <h2 class="section-title">Meet Our <span>Expert</span> Faculty</h2>
+                <p class="section-sub mx-auto mt-2">World-class educators, researchers, and clinicians dedicated to your success.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+                <div class="faculty-card bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up">
+                    <div class="avatar-lg" style="background-image: url('https://i.pinimg.com/736x/09/21/fc/0921fc87aa989330b8d403014bf4f340.jpg');"></div>
+                    <h4 class="font-bold text-primary"><i class="fas fa-user-tie text-gold mr-1"></i>Prof. Sarah Johnson</h4>
+                    <p class="text-gold text-sm font-medium">Dean, Faculty of Nursing</p>
+                    <p class="text-textSecondary text-xs mt-1"><i class="fas fa-graduation-cap mr-1"></i>PhD, RN, FAAN</p>
+                </div>
+                <div class="faculty-card bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="100">
+                    <div class="avatar-lg" style="background-image: url('https://i.pinimg.com/736x/09/21/fc/0921fc87aa989330b8d403014bf4f340.jpg');"></div>
+                    <h4 class="font-bold text-primary"><i class="fas fa-user-tie text-gold mr-1"></i>Dr. Michael Chen</h4>
+                    <p class="text-gold text-sm font-medium">Director, Research &amp; Innovation</p>
+                    <p class="text-textSecondary text-xs mt-1"><i class="fas fa-graduation-cap mr-1"></i>MD, MPH, FACP</p>
+                </div>
+                <div class="faculty-card bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="200">
+                    <div class="avatar-lg" style="background-image: url('https://i.pinimg.com/736x/09/21/fc/0921fc87aa989330b8d403014bf4f340.jpg');"></div>
+                    <h4 class="font-bold text-primary"><i class="fas fa-user-tie text-gold mr-1"></i>Prof. Emily Rodriguez</h4>
+                    <p class="text-gold text-sm font-medium">Chair, Health Sciences</p>
+                    <p class="text-textSecondary text-xs mt-1"><i class="fas fa-graduation-cap mr-1"></i>PhD, MS, RD</p>
+                </div>
+                <div class="faculty-card bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition hover:-translate-y-1" data-aos="fade-up" data-aos-delay="300">
+                    <div class="avatar-lg" style="background-image: url('https://i.pinimg.com/736x/09/21/fc/0921fc87aa989330b8d403014bf4f340.jpg');"></div>
+                    <h4 class="font-bold text-primary"><i class="fas fa-user-tie text-gold mr-1"></i>Dr. James Okafor</h4>
+                    <p class="text-gold text-sm font-medium">Head, Clinical Education</p>
+                    <p class="text-textSecondary text-xs mt-1"><i class="fas fa-graduation-cap mr-1"></i>MD, FACS, FRCS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- CAMPUS LIFE WITH IMAGES -->
+    <!-- ============================================================== -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-camera mr-1"></i> Campus Life</span>
+                <h2 class="section-title">Experience <span>Life</span> at RSI</h2>
+                <p class="section-sub mx-auto mt-2">A vibrant campus where innovation, collaboration, and excellence thrive every day.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt-10" data-aos="fade-up">
+                <!-- Simulation Labs -->
+                <div class="campus-card" style="background-image: url('https://www.solent.ac.uk/image-library/facilities/nursing-lab-1-min.x23730242.jpg');">
+                    <div class="overlay"></div>
+                    <div class="label"> Simulation Labs</div>
+                </div>
+                <!-- Nursing Labs -->
+                <div class="campus-card" style="background-image: url('https://www.eastern.edu/sites/default/files/styles/crop_gallery_item_7_5/public/Nursing-Lab-6.jpg?h=a733a07c&itok=XVrxg1iv');">
+                    <div class="overlay"></div>
+                    <div class="label"> Nursing Labs</div>
+                </div>
+                <!-- Research Labs -->
+                <div class="campus-card" style="background-image: url('https://www.ellenzweig.com/wp-content/uploads/2024/09/Vision-Hero-and-featured-image-2880x1780-1-scaled.jpg');">
+                    <div class="overlay"></div>
+                    <div class="label"> Research Labs</div>
+                </div>
+                <!-- Student Activities -->
+                <div class="campus-card" style="background-image: url('https://clincasequest.hospital/wp-content/uploads/sites/7/2021/05/business_game-768x512-1.jpg');">
+                    <div class="overlay"></div>
+                    <div class="label"> Student Activities</div>
+                </div>
+                <!-- Conferences -->
+                <div class="campus-card" style="background-image: url('https://media.licdn.com/dms/image/v2/D5612AQEJFZ1514lRqg/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1735795617498?e=2147483647&v=beta&t=vH_xwwHztk9ijtJNMVyq839LtPQiLcNQCs4VEAbGkNc');">
+                    <div class="overlay"></div>
+                    <div class="label"> Conferences</div>
+                </div>
+                <!-- Workshops -->
+                <div class="campus-card" style="background-image: url('https://acorn.works/wp-content/uploads/2022/07/consultant-running-a-small-workshop-with-a-team-of-employees-scaled.jpg');">
+                    <div class="overlay"></div>
+                    <div class="label">Workshops</div>
+                </div>
+                <!-- Innovation Events -->
+                <div class="campus-card" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1yH_chHe20ucYpCZXrg7H9m_FTBYcYeaewg&s');">
+                    <div class="overlay"></div>
+                    <div class="label"> Innovation Events</div>
+                </div>
+                <!-- Clinical Training -->
+                <div class="campus-card" style="background-image: url('data:image/jpeg;base64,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');">
+                    <div class="overlay"></div>
+                    <div class="label"> Clinical Training</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- GALLERY SECTION WITH IMAGES -->
+    <!-- ============================================================== -->
+    <section class="py-16 md:py-20 bg-brown-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-images mr-1"></i> Gallery</span>
+                <h2 class="section-title">Campus <span>Moments</span></h2>
+                <p class="section-sub mx-auto mt-2">A glimpse into the vibrant life and state-of-the-art facilities at Royal Smart Institute.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10" data-aos="fade-up">
+                <div class="gallery-item" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnApDkH8X74xk3Le1wcfN5GotSnlUvol7drQ&s');"></div>
+                <div class="gallery-item" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg--W5BmuT9r2kGkYi8-WyjRM4Mbp__fBrUw&s');"></div>
+                <div class="gallery-item" style="background-image: url('https://umdc.edu.pk/wp-content/uploads/2025/09/images-69.jpg');"></div>
+                <div class="gallery-item" style="background-image: url('https://media.istockphoto.com/id/2198864178/photo/woman-nurse-or-student-writing-with-book-for-internship-studying-or-research-at-med-school.jpg?s=612x612&w=0&k=20&c=hOL-1-0ty0LyE034lwhV1gaNeS-L8UDY1ec6Hi3f4N4=');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.adsttc.com/media/images/5af5/092d/f197/cc7f/fc00/00df/medium_jpg/KocUnivHast-Yercekim-DSCF2094-HDR_copy.jpg?1526008099');"></div>
+                <div class="gallery-item" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu9pPauErzBjKuMR7igcndKCOqLd7TWZKq4A&s');"></div>
+                <div class="gallery-item" style="background-image: url('https://rlkumc.edu.pk/images/gallery/gal%20(13).JPG');"></div>
+                <div class="gallery-item" style="background-image: url('https://indexmedicalcollege.in/wp-content/uploads/2026/04/DJI_0720-scaled.jpg');"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- ADMISSIONS -->
+    <!-- ============================================================== -->
+    <section id="admissions" class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <span class="section-badge"><i class="fas fa-pencil-alt mr-1"></i> Admissions</span>
+                    <h2 class="section-title">Your Journey <span>Starts Here</span></h2>
+                    <p class="text-textSecondary text-base md:text-lg leading-relaxed mt-3">Join a community of future healthcare leaders. Our admissions process is designed to be transparent, supportive, and accessible.</p>
+                    <div class="mt-6 space-y-0">
+                        <div class="timeline-step"><div class="num"><i class="fas fa-check"></i></div><div><h5>Apply Online</h5><p>Complete our simple online application form.</p></div></div>
+                        <div class="timeline-step"><div class="num"><i class="fas fa-file-alt"></i></div><div><h5>Submit Documents</h5><p>Upload your academic transcripts, CV, and supporting materials.</p></div></div>
+                        <div class="timeline-step"><div class="num"><i class="fas fa-search"></i></div><div><h5>Application Review</h5><p>Our admissions committee reviews your application holistically.</p></div></div>
+                        <div class="timeline-step"><div class="num"><i class="fas fa-comment"></i></div><div><h5>Interview / Assessment</h5><p>Selected candidates are invited for an interview or assessment.</p></div></div>
+                        <div class="timeline-step"><div class="num"><i class="fas fa-graduation-cap"></i></div><div><h5>Enrollment</h5><p>Congratulations! Complete your enrollment and begin your journey.</p></div></div>
+                    </div>
+                    <div class="flex flex-wrap gap-3 mt-6">
+                        <a href="#" class="btn-gold-light"><i class="fas fa-paper-plane"></i> Apply Today</a>
+                        <a href="#" class="btn-outline-gold"><i class="fas fa-file-alt"></i> Request Information</a>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="bg-brown-light rounded-2xl p-8 border border-gold/10 shadow-sm">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center text-gold text-xl"><i class="fas fa-calendar-check"></i></div>
+                            <div><h4 class="font-bold text-primary text-lg">Admissions Open 2026</h4><p class="text-textSecondary text-sm">Apply now for the upcoming academic year</p></div>
+                        </div>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between border-b border-gray-200 pb-2"><span class="text-textSecondary"><i class="fas fa-calendar-alt mr-1"></i>Application Deadline</span><span class="font-semibold text-primary">August 15, 2026</span></div>
+                            <div class="flex justify-between border-b border-gray-200 pb-2"><span class="text-textSecondary"><i class="fas fa-clock mr-1"></i>Semester Start</span><span class="font-semibold text-primary">September 1, 2026</span></div>
+                            <div class="flex justify-between"><span class="text-textSecondary"><i class="fas fa-gem mr-1"></i>Scholarships Available</span><span class="font-semibold text-gold"><i class="fas fa-check-circle"></i> Yes</span></div>
+                        </div>
+                        <div class="mt-4 p-3 bg-primary/5 rounded-lg border border-primary/10 text-xs text-textSecondary"><i class="fas fa-info-circle text-gold mr-1"></i> Need help? Contact <a href="mailto:admissions@royalsmart.edu" class="text-gold font-medium">admissions@royalsmart.edu</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PARTNERS / AFFILIATIONS -->
+    <!-- ============================================================== -->
+    <section class="py-16 md:py-20 bg-brown-light-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-handshake mr-1"></i> Our Partners</span>
+                <h2 class="section-title">Global <span>Affiliations</span></h2>
+                <p class="section-sub mx-auto mt-2">Proudly collaborating with leading healthcare institutions and organizations worldwide.</p>
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-6 md:gap-10 mt-10" data-aos="fade-up">
+                <div class="partner-item"><div class="partner-icon"><i class="fas fa-hospital"></i></div><span class="partner-name">Mayo Clinic</span></div>
+                <div class="partner-item"><div class="partner-icon"><i class="fas fa-dna"></i></div><span class="partner-name">Genentech</span></div>
+                <div class="partner-item"><div class="partner-icon"><i class="fas fa-university"></i></div><span class="partner-name">Harvard Medical</span></div>
+                <div class="partner-item"><div class="partner-icon"><i class="fas fa-globe-americas"></i></div><span class="partner-name">WHO</span></div>
+                <div class="partner-item"><div class="partner-icon"><i class="fas fa-pills"></i></div><span class="partner-name">Pfizer</span></div>
+                <div class="partner-item"><div class="partner-icon"><i class="fas fa-microscope"></i></div><span class="partner-name">NIH</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- NEWS & EVENTS -->
+    <!-- ============================================================== -->
+    <section id="news" class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-badge"><i class="fas fa-newspaper mr-1"></i> News &amp; Events</span>
+                <h2 class="section-title">Latest <span>News</span> &amp; Events</h2>
+                <p class="section-sub mx-auto mt-2">Stay updated with the latest happenings at Royal Smart Institute.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 mt-10">
+                <div class="news-card" data-aos="fade-up">
+                    <div class="img" style="background-image: url('https://www.cio.com/wp-content/uploads/2026/03/217732-0-61786400-1773309858-shutterstock_2347235209.jpg?quality=50&strip=all&w=1024');"><span class="date"><i class="far fa-calendar mr-1"></i> May 15, 2026</span></div>
+                    <div class="body"><span class="cat"><i class="fas fa-tag mr-1"></i> Conference</span><h5>International Healthcare Innovation Summit 2026</h5><p>Join us for a global gathering of healthcare leaders, researchers, and innovators.</p><span class="read-more">Read More <i class="fas fa-arrow-right"></i></span></div>
+                </div>
+                <div class="news-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="img" style="background-image: url('https://techmate.co.uk/wp-content/uploads/2023/10/close-up-researcher-holding-glassware.jpg.webp');"><span class="date"><i class="far fa-calendar mr-1"></i> June 2, 2026</span></div>
+                    <div class="body"><span class="cat"><i class="fas fa-tag mr-1"></i> Research</span><h5>New AI-Powered Diagnostic Lab Launched</h5><p>Our new state-of-the-art AI diagnostic lab will revolutionize patient care.</p><span class="read-more">Read More <i class="fas fa-arrow-right"></i></span></div>
+                </div>
+                <div class="news-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="img" style="background-image: url('https://media.cnn.com/api/v1/images/stellar/prod/130529141609-lifeswork-medical-advances-test-tube.jpg?q=w_2290,h_1526,x_0,y_0,c_fill');"><span class="date"><i class="far fa-calendar mr-1"></i> June 20, 2026</span></div>
+                    <div class="body"><span class="cat"><i class="fas fa-tag mr-1"></i> Achievement</span><h5>RSI Ranked #1 in Healthcare Education</h5><p>Royal Smart Institute has been recognized as the leading healthcare university.</p><span class="read-more">Read More <i class="fas fa-arrow-right"></i></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- VISION & MISSION -->
+    <!-- ============================================================== -->
+    <section class="py-16 md:py-20 bg-brown-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid md:grid-cols-2 gap-8" data-aos="fade-up">
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-eye"></i></div>
+                    <h3 class="text-2xl font-extrabold text-primary mt-3"><i class="fas fa-arrow-right text-gold mr-2"></i>Our Vision</h3>
+                    <p class="text-textSecondary text-base leading-relaxed mt-2">To become a globally recognized center of excellence in health sciences, nursing, midwifery, healthcare management, innovation, research, and professional education.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center text-2xl text-gold"><i class="fas fa-bullseye"></i></div>
+                    <h3 class="text-2xl font-extrabold text-primary mt-3"><i class="fas fa-arrow-right text-gold mr-2"></i>Our Mission</h3>
+                    <p class="text-textSecondary text-base leading-relaxed mt-2">To transform students into competent healthcare professionals, visionary leaders, ethical practitioners, researchers, and innovators capable of creating positive change in healthcare systems and communities worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- FINAL CALL TO ACTION -->
+    <!-- ============================================================== -->
+    <section class="py-16 md:py-20 text-white text-center" style="background: linear-gradient(135deg, #001a3f 0%, #003a7a 100%);">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6" data-aos="fade-up">
+            <span class="inline-block bg-goldLight/20 text-goldLight text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded-full border border-goldLight/20 mb-3">
+                <i class="fas fa-rocket mr-1"></i> Join Us
+            </span>
+            <h2 class="text-3xl md:text-4xl font-extrabold">Join the Next Generation of <span class="text-goldLight">Healthcare Leaders</span></h2>
+            <p class="text-white/70 text-base md:text-lg max-w-2xl mx-auto mt-3">Your journey toward excellence, innovation, leadership, and global impact begins at Royal Smart Institute.</p>
+            <div class="flex flex-wrap justify-center gap-4 mt-6">
+                <a href="#admissions" class="btn-gold-light"><i class="fas fa-paper-plane"></i> Apply Now</a>
+                <a href="#contact" class="btn-outline-white"><i class="fas fa-info-circle"></i> Request Information</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- FOOTER -->
+    <!-- ============================================================== -->
+    <footer class="footer pt-12 pb-6" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-white/10">
+                <!-- About with Logo -->
+                <div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <img src="images/logo.png" alt="Royal Smart Institute" class="footer-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div style="display:none;" class="flex items-center gap-2">
+                            <div class="w-9 h-9 rounded-xl bg-goldLight/20 flex items-center justify-center text-goldLight"><i class="fas fa-heartbeat"></i></div>
+                            <div><div class="font-bold text-white text-sm">ROYAL SMART</div><div class="text-[9px] text-white/50 tracking-wider">INSTITUTE OF HEALTH SCIENCES</div></div>
+                        </div>
+                    </div>
+                    <p class="text-white/60 text-sm">Transforming healthcare education through excellence, innovation, and leadership.</p>
+                    <div class="flex gap-2 mt-3">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div>
+                    <h5 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Quick Links</h5>
+                    <ul class="space-y-1.5 text-sm">
+                        <li><a href="#about"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>About Us</a></li>
+                        <li><a href="#programs"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>Programs</a></li>
+                        <li><a href="#admissions"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>Admissions</a></li>
+                        <li><a href="#research"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>Research &amp; Innovation</a></li>
+                        <li><a href="#student-life"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>Student Life</a></li>
+                        <li><a href="#faculty"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>Faculty</a></li>
+                        <li><a href="#news"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>News &amp; Events</a></li>
+                    </ul>
+                </div>
+                <!-- Programs -->
+                <div>
+                    <h5 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Programs</h5>
+                    <ul class="space-y-1.5 text-sm">
+                        <li><a href="#"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>BSN (Nursing)</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>BS Health Sciences</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>BS Allied Health</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>BS Entrepreneurship</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>BS Midwifery</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right text-goldLight/30 mr-1"></i>BS Health Management</a></li>
+                    </ul>
+                </div>
+                <!-- Contact & Newsletter -->
+                <div>
+                    <h5 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Contact</h5>
+                    <ul class="space-y-1.5 text-sm text-white/60">
+                        <li><i class="fas fa-map-marker-alt text-goldLight w-5"></i> 123 Health Sciences Blvd, Medical City</li>
+                        <li><i class="fas fa-phone text-goldLight w-5"></i> +1 (234) 567-890</li>
+                        <li><i class="fas fa-envelope text-goldLight w-5"></i> info@royalsmart.edu</li>
+                    </ul>
+                    
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-3 pt-4 text-white/40 text-xs">
+                <p><i class="fas fa-copyright mr-1"></i> 2026 Royal Smart Institute of Health Sciences &amp; Professional Studies. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-goldLight">Privacy Policy</a>
+                    <a href="#" class="hover:text-goldLight">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================== -->
+    <!-- SCRIPTS -->
+    <!-- ============================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // AOS
+            if (typeof AOS !== 'undefined') {
+                AOS.init({ duration: 700, once: true, offset: 40, easing: 'ease-out-quad' });
+            }
+
+            // Mobile Nav
+            const toggle = document.getElementById('mobileToggle');
+            const nav = document.getElementById('navLinks');
+            if (toggle && nav) {
+                toggle.addEventListener('click', function() {
+                    nav.classList.toggle('open');
+                    this.querySelector('i').className = nav.classList.contains('open') ? 'fas fa-times' : 'fas fa-bars';
+                });
+                nav.querySelectorAll('.nav-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        nav.classList.remove('open');
+                        toggle.querySelector('i').className = 'fas fa-bars';
+                    });
+                });
+            }
+
+            // Header scroll shadow
+            const header = document.getElementById('mainHeader');
+            window.addEventListener('scroll', function() {
+                header.classList.toggle('scrolled', window.scrollY > 20);
+            });
+
+            // Smooth scroll
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        const offset = 80;
+                        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                        window.scrollTo({ top, behavior: 'smooth' });
+                    }
+                });
+            });
+
+            // Active nav on scroll
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            window.addEventListener('scroll', function() {
+                let current = '';
+                sections.forEach(section => {
+                    const top = section.offsetTop - 100;
+                    if (window.scrollY >= top) current = section.getAttribute('id');
+                });
+                navLinks.forEach(link => {
+                    link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+                });
+            });
+
+            // Swiper
+            if (typeof Swiper !== 'undefined') {
+                new Swiper('.testimonialSwiper', {
+                    slidesPerView: 1,
+                    spaceBetween: 24,
+                    loop: true,
+                    autoplay: { delay: 5000, disableOnInteraction: false },
+                    pagination: { el: '.swiper-pagination', clickable: true },
+                    breakpoints: {
+                        768: { slidesPerView: 2 },
+                        1024: { slidesPerView: 2 },
+                    },
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
